@@ -1,20 +1,5 @@
 {
   "apps": [
-  
-  {
-      "name": "Slayer Game Argon",
-      "packageName": "com.school.item.vehicle.factory.argon",
-      "targetAsin": "B0GMXW4Q97",
-      "storeUrl": "https://www.amazon.com/Builder-Stunt-Racing-School-Kids/dp/B0GMXW4Q97",
-      "rewardedVideoURL": "https://files.catbox.moe/9p26dl.mp4"
-    }, 
-    {
-      "name": "Fashion Queen",
-      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
-      "targetAsin": "B07FLD5PS4",
-      "storeUrl": "https://www.amazon.com/Beauty-Dress-Lucky-Runner-Change/dp/B07FLD5PS4",
-      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1794827410/V2.mp4"
-    },
     {
       "name": "Midnight Car Racing",
       "packageName": "com.car.racing.midnight.dts",
@@ -23,18 +8,67 @@
       "rewardedVideoURL": "https://files.catbox.moe/rfgca8.mp4"
     },
     {
-      "name": "AirPlane Simulator",
-      "packageName": "com.ikk.flight.pilot.airplane.games",
-      "targetAsin": "B0BFQPLZS1",
-      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
-      "rewardedVideoURL": "https://files.catbox.moe/8odv11.mp4"
+      "name": "Midnight Car Racing",
+      "packageName": "com.car.racing.midnight.dts",
+      "targetAsin": "B0GX34M692",
+      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
+      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
     },
-  {
-      "name": "Dino Hunting",
-      "packageName": "com.dino.family.simulator.hunt",
-      "targetAsin": "B0GHNNSRLC",
-      "storeUrl": "https://www.amazon.com/Hunting-Family-Simulator-Dinosaur-world/dp/B0GHNNSRLC",
-      "rewardedVideoURL": "https://files.catbox.moe/zapmbp.mp4"
+    {
+      "name": "Bike Wheelie",
+      "packageName": "com.bike.wheeling.racing.master.dts",
+      "targetAsin": "B0GMJNQHKY",
+      "storeUrl": "https://www.amazon.com/Bike-Wheelie-Stunt-Rider-Extreme/dp/B0GMJNQHKY",
+      "rewardedVideoURL": "https://files.catbox.moe/kqeb9s.mp4"
+    },
+    {
+      "name": "Superhero Car Racing OL",
+      "packageName": "com.dts.open.world.fight.brainrot",
+      "targetAsin": "B0GFF6GCKY",
+      "storeUrl": "https://www.amazon.com/Superhero-Mega-Stunt-Racing-Games/dp/B0GFF6GCKY",
+      "rewardedVideoURL": "https://files.catbox.moe/kehy6w.mp4"
+    },
+    {
+      "name": "Midnight Car Racing OL",
+      "packageName": "com.car.racing.midnight.dts",
+      "targetAsin": "B0GX34M692",
+      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
+      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+    },
+    {
+      "name": "Slayer Game Argon",
+      "packageName": "com.school.item.vehicle.factory.argon",
+      "targetAsin": "B0GMXW4Q97",
+      "storeUrl": "https://www.amazon.com/Builder-Stunt-Racing-School-Kids/dp/B0GMXW4Q97",
+      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1795523688/Shadow_Slayer_V3.mp4"
+    },
+    {
+      "name": "Mega Car Racing Argon",
+      "packageName": "com.grand.gang.opn.crime.city",
+      "targetAsin": "B0FY7XDPB9",
+      "storeUrl": "https://www.amazon.com/Impossible-Mega-Ramp-Stunt-Crazy/dp/B0FY7XDPB9",
+      "rewardedVideoURL": "https://files.catbox.moe/kehy6w.mp4"
+    },
+    {
+      "name": "Car Driving Simulator OL",
+      "packageName": "com.dts.car.driving.simulator",
+      "targetAsin": "B0GFNKG9XL",
+      "storeUrl": "https://www.amazon.com/OL-Games-Driving-Simulator-Game/dp/B0GFNKG9XL",
+      "rewardedVideoURL": "https://files.catbox.moe/6bmh8p.mp4"
+    },
+    {
+      "name": "Fashion Queen",
+      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
+      "targetAsin": "B07FLD5PS4",
+      "storeUrl": "https://www.amazon.com/Beauty-Dress-Lucky-Runner-Change/dp/B07FLD5PS4",
+      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1794827410/V2.mp4"
+    },
+    {
+      "name": "Tactical Stealth AG",
+      "packageName": "com.wkg.fpspubshooting",
+      "targetAsin": "B0CGMFJVXL",
+      "storeUrl": "https://www.amazon.com/Gunfights-Tactical-Missions-Commando-challenges/dp/B0CGMFJVXL",
+      "rewardedVideoURL": "https://files.catbox.moe/2mbs0u.mp4"
     },
     {
       "name": "Bike Wheelie",
@@ -42,13 +76,6 @@
       "targetAsin": "B0GMJNQHKY",
       "storeUrl": "https://www.amazon.com/Bike-Wheelie-Stunt-Rider-Extreme/dp/B0GMJNQHKY",
       "rewardedVideoURL": "https://files.catbox.moe/k2a5hw.mp4"
-    },
-  {
-      "name": "Dino Hunting",
-      "packageName": "com.dino.family.simulator.hunt",
-      "targetAsin": "B0GHNNSRLC",
-      "storeUrl": "https://www.amazon.com/Hunting-Family-Simulator-Dinosaur-world/dp/B0GHNNSRLC",
-      "rewardedVideoURL": "https://files.catbox.moe/zapmbp.mp4"
     }
   ]
 }
