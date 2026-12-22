@@ -8,18 +8,18 @@
       "rewardedVideoURL": "https://files.catbox.moe/rfgca8.mp4"
     },
     {
-      "name": "Midnight Car Racing",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
-    },
-    {
       "name": "Bike Wheelie",
       "packageName": "com.bike.wheeling.racing.master.dts",
       "targetAsin": "B0GMJNQHKY",
       "storeUrl": "https://www.amazon.com/Bike-Wheelie-Stunt-Rider-Extreme/dp/B0GMJNQHKY",
       "rewardedVideoURL": "https://files.catbox.moe/kqeb9s.mp4"
+    },
+    {
+      "name": "Midnight Car Racing",
+      "packageName": "com.car.racing.midnight.dts",
+      "targetAsin": "B0GX34M692",
+      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
+      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
     },
     {
       "name": "Superhero Car Racing OL",
@@ -29,25 +29,11 @@
       "rewardedVideoURL": "https://files.catbox.moe/kehy6w.mp4"
     },
     {
-      "name": "Midnight Car Racing OL",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
-    },
-    {
       "name": "Slayer Game Argon",
       "packageName": "com.school.item.vehicle.factory.argon",
       "targetAsin": "B0GMXW4Q97",
       "storeUrl": "https://www.amazon.com/Builder-Stunt-Racing-School-Kids/dp/B0GMXW4Q97",
       "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1795523688/Shadow_Slayer_V3.mp4"
-    },
-    {
-      "name": "Mega Car Racing Argon",
-      "packageName": "com.grand.gang.opn.crime.city",
-      "targetAsin": "B0FY7XDPB9",
-      "storeUrl": "https://www.amazon.com/Impossible-Mega-Ramp-Stunt-Crazy/dp/B0FY7XDPB9",
-      "rewardedVideoURL": "https://files.catbox.moe/kehy6w.mp4"
     },
     {
       "name": "Car Driving Simulator OL",
@@ -69,13 +55,6 @@
       "targetAsin": "B0CGMFJVXL",
       "storeUrl": "https://www.amazon.com/Gunfights-Tactical-Missions-Commando-challenges/dp/B0CGMFJVXL",
       "rewardedVideoURL": "https://files.catbox.moe/2mbs0u.mp4"
-    },
-    {
-      "name": "Bike Wheelie",
-      "packageName": "com.bike.wheeling.racing.master.dts",
-      "targetAsin": "B0GMJNQHKY",
-      "storeUrl": "https://www.amazon.com/Bike-Wheelie-Stunt-Rider-Extreme/dp/B0GMJNQHKY",
-      "rewardedVideoURL": "https://files.catbox.moe/k2a5hw.mp4"
     }
   ]
 }
